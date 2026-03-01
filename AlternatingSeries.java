@@ -22,7 +22,7 @@ if(i % 2 == 0)
 sum -= 1.0 / i;
 else
 sum += 1.0 / i;
-Soumik Karmakar - Object Oriented Programming with Java
+
 }
 System.out.println("Sum: " + sum);
 }
@@ -37,7 +37,7 @@ if(i % 2 == 0)
 sum -= 1.0 / i;
 else
 sum += 1.0 / i;
-Soumik Karmakar - Object Oriented Programming with Java
+
 }
 System.out.println("Sum: " + sum);
 }

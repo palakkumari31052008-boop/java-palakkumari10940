@@ -26,7 +26,7 @@ sum += d * d * d;
 }
 if(sum == n)
 System.out.println("Armstrong");
-Soumik Karmakar - Object Oriented Programming with Java
+
 else
 System.out.println("Not Armstrong");
 }
@@ -43,7 +43,7 @@ sum += d * d * d;
 }
 if(sum == n)
 System.out.println("Armstrong");
-Soumik Karmakar - Object Oriented Programming with Java
+
 else
 System.out.println("Not Armstrong");
 }
